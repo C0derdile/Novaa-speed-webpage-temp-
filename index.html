@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Novaa Speed Community</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- AOS animation library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+</head>
+<body>
+  <div id="background-canvas"></div>
+  <header>
+    <img src="ns.jpg" alt="Novaa Speed Logo" />
+    <h1>Novaa Speed</h1>
+  </header>
+  <main>
+    <section class="intro" data-aos="fade-up">
+      <h2>Welcome to Novaa Speed</h2>
+      <p>A community of 100+ people: building projects and startups together to make our world better!</p>
+    </section>
+    <section class="projects" data-aos="fade-up">
+      <h2>Completed Projects</h2>
+      <div class="cards">
+        <div class="card">Project One (Soon)</div>
+        <div class="card">Project Two (Soon)</div>
+      </div>
+    </section>
+    <section class="work-in-progress" data-aos="fade-up">
+      <h2>Work in Progress</h2>
+      <div class="cards">
+        <div class="card">Startup X (WIP)</div>
+        <div class="card">Community App (WIP)</div>
+      </div>
+    </section>
+  </main>
+  <footer class="credits">
+    <p>Designed & developed by <strong>Coderdile</strong></p>
+  </footer>
+  <!-- JS for interactive stars background -->
+  <script src="script.js"></script>
+  <!-- JS for scroll animations -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800 });
+  </script>
+</body>
+</html>
